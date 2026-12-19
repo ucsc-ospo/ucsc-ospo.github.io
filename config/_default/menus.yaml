@@ -21,15 +21,7 @@ main:
     parent: programs
     url: "/osre"
     weight: 10
-  - name: 🧪 Summer of Reproducibility
-    parent: programs
-    url: "/sor"
-    weight: 15  
-  - name: 🪺 Open Source Incubator Fellowship
-    parent: programs
-    url: "/post/incubator"
-    weight: 20
-  - name: 🎓 Open Source Education
+   - name: 🎓 Open Source Education
     parent: programs
     url: "/education"
     weight: 30
