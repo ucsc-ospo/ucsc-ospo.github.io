@@ -15,7 +15,6 @@ The UCSC OSPO is looking for mentors to be part of our 2027 Open Source Research
 {{% cta cta_link="/osredocs/mentorfaq" cta_text="27FAQ for Mentors -->" %}}
 {{% cta cta_link="/osredocs/formentors" cta_text="The Instructions -->" %}}
 
-While typical OSRE supported projects require mentors who are connected to University of California-based open source projects, the Summer of Reproducibility allows us to also support  mentors interested in research projects related to the creation and usage of reproducibilty artifacts. 
 
 The OSRE aims to increase student capabilities in working in open source projects and creating reproducible artifacts, as well as add productive open source contributors and promote open source and reproducibility throughout the UC system and beyond.
 
@@ -31,9 +30,8 @@ If you could use undergraduate* research assistance over the summer with your on
 Your project needs to have at least one mentor affiliated with the University of California or associated DOE national labs.
 {{% /callout %}}
 
-**For University of California (UC) projects:** Any UC-affiliated faculty, researchers or graduate students working on projects that are or will ultimately be part of an open source community/ecosystem. 
+Any UC-affiliated faculty, researchers or graduate students working on projects that are or will ultimately be part of an open source community/ecosystem. 
 
-**For Summer of Reproducibility (SoR) projects:** Researchers and faculty looking to support the open source production or use of reproducibility artifacts.
 
 {{% callout note %}}
 All software created as part of an OSRE project must be released as free and open source under a license that is both approved by the Open Source Initiative (OSI) and recognized as free by the Free Software Foundation (FSF).
