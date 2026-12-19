@@ -16,4 +16,4 @@ The Open Source Research Experience (OSRE) program by the Open Source Program Of
 (<a href="https://ucsc-ospo.github.io/post/20220929">final 2022 reports</a>)<br><br>  
 </center>
 
-The [OSRE 2023](/osre23) introduced the **Summer of Reproducibility** ([2023](/sor23), [2024](/sor24), [2025](/sor25)).
+The [OSRE 2023](/osre23) introduced the **Summer of Reproducibility** ([2023](/sor23), [2024](/sor24), [2025](/sor25)). The Summer of Reproducibility was supported by the National Science Foundation under Grant Nos. 2226406, 2226407, and 2226408 (REPETO). Funding for the program ended in September 2026 and we are no longer accepting SoR project ideas or contributor proposals. See the [SoR page](/sor) for more on that program. 
