@@ -5,10 +5,10 @@ subtitle: "Matching researchers with summer students and sponsors."
 ---
 The Open Source Research Experience (OSRE) program by the Open Source Program Office (OSPO) UC Santa Cruz provides support for undergraduate and graduate students contributing to open source research efforts. The goal of the program is to seed contributor communities of open source research efforts and to help make computational research efforts reproducible. With this program the OSPO participates as mentor organization in [Google Summer of Code](https://summerofcode.withgoogle.com) and other outreach and sponsorship programs. 
 
-{{% cta cta_link="/osre26" cta_text="OSRE 2027" %}}
+{{% cta cta_link="/osre2" cta_text="OSRE 2027" %}}
 
 <center>
-<a href="/osre25">OSRE 2026</a><br>
+<a href="/osre26">OSRE 2026</a><br>
 <a href="/osre25">OSRE 2025</a><br>
 <a href="/osre24">OSRE 2024</a><br>
 <a href="/osre23">OSRE 2023</a><br>
