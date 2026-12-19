@@ -21,7 +21,7 @@ main:
     parent: programs
     url: "/osre"
     weight: 10
-   - name: 🎓 Open Source Education
+  - name: 🎓 Open Source Education
     parent: programs
     url: "/education"
     weight: 30
