@@ -1,9 +1,9 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: "🪺 Open Source Incubator Fellowship"
+title: "🪺 Open Source Incubator Fellowship (ended in 2024)"
 subtitle: "For postdocs to grow open source communities around their research products."
-summary: "This program supports the work of postdoctoral scholars aiming to create and grow productive open source contributor communities around innovative research prototypes in order to amplify the impact of their research. To be considered for this program, a postdoctoral scholar should have a research prototype with significant open source software or hardware infrastructure and a UC Santa Cruz-based faculty mentor."
+summary: "This program supported the work of postdoctoral scholars aiming to create and grow productive open source contributor communities around innovative research prototypes in order to amplify the impact of their research. This program is not currently active."
 authors: [slieggi,carlosm]
 tags: [ospo]
 categories: [programs]
@@ -30,31 +30,37 @@ projects: []
 
 # Overview
 
-The Open Source Incubator Fellowship, funded through through the UCSC Open Source Program Office (OSPO), supports the work of postdoctoral scholars aiming to create and grow productive open source contributor communities around innovative research prototypes in order to amplify the impact of their research. A successful application includes (1) a research prototype with significant open source software or hardware infrastructure typically created as part of the applicant’s Ph.D. project and (2) strong evidence that the proposed project would be met with great interest by at least one well-established open source community.
+The Open Source Incubator Fellowship supported the work of postdoctoral scholars aiming to create and grow productive open source contributor communities around innovative research prototypes in order to amplify the impact of their research. 
+<!-- A successful application includes (1) a research prototype with significant open source software or hardware infrastructure typically created as part of the applicant’s Ph.D. project and (2) strong evidence that the proposed project would be met with great interest by at least one well-established open source community.-->
 
-Incubator Fellows play the role of "open source ambassadors" at UC Santa Cruz by displaying exemplary open source project and community management practices and by sharing their experience via mentorship and classroom instructions so students learn how to productively engage in open source projects. Ideal incubator fellows are inclusive, comfortable reaching across different scientific disciplines, and run compelling projects that have broad interdisciplinary appeal.
+Incubator Fellows played the role of "open source ambassadors" at UC Santa Cruz by displaying exemplary open source project and community management practices and by sharing their experience via mentorship and classroom instructions so students learn how to productively engage in open source projects. Ideal incubator fellows are inclusive, comfortable reaching across different scientific disciplines, and run compelling projects that have broad interdisciplinary appeal.
 
-# Current Incubator Fellows
+# Previous Incubator Fellows
 
-Thanks to the Alfred P. Sloan Foundation the OSPO can currently fund up to two incubator fellows. The OSPO is in the process of raising more funding to expand the Incubator Fellowship within UC Santa Cruz and across other UC campuses. Please welcome the inaugural 2022 cohort:
+Thanks to the Alfred P. Sloan Foundation the OSPO supported two incubator fellows:
 
-<div style="float:right;position: releative; top: -80px">
-<img src="oskarelek.jpg" alt="Portrait of Oskar Elek" style="width:150px">
-</div>
 
-## Dr.-Ing. Oskar Elek
 
-Dr.-Ing. {{% mention oelek %}} works on the project "Polyphorm + PolyPhy: An open source software platform for learning and visualizing connectivity patterns in complex datasets." For more information, please see his [website](https://elek.pub/). 
 
+## Dr. Emily Lovell
+
+Dr. {{% mention elovell %}} worked on "Strengthening Underserved Segments of the Open Source Pipeline". [Dr Lovell](authors/elovell) has been OSPO Associate Director since 2025.
 <div style="float:right;position: releative; top: -80px">
 <img src="emilylovell.jpg" alt="Portrait of Emily Lovell" style="width:150px">
 </div>
 
-## Dr. Emily Lovell
+## Dr.-Ing. Oskar Elek
 
-Dr. {{% mention elovell %}} works on "Strengthening Underserved Segments of the Open Source Pipeline". For more information, please see her [website](https://users.soe.ucsc.edu/~emme/).
+Dr.-Ing. {{% mention oelek %}} worked on the project "Polyphorm + PolyPhy: An open source software platform for learning and visualizing connectivity patterns in complex datasets." For more information, please see his [website](https://elek.pub/). 
+<div style="float:right;position: releative; top: -80px">
+<img src="oskarelek.jpg" alt="Portrait of Oskar Elek" style="width:150px">
+</div>
 
-# Eligibility/Requirements
+
+
+The OSPO hopes to identify new funds so that it can restart this Fellowship within UC Santa Cruz and across other UC campuses. 
+
+<!-- # Eligibility/Requirements
 
 - A mentor who is a member of UC Santa Cruz faculty
 - Completion of Ph.D. (Ph.D. must be in hand at time of appointment)
@@ -103,8 +109,8 @@ All applications should include:
           -  End-user documentation
           -  Issue tracker
           -  Community engagement or on-boarding forum
-          -  Contribution/coding guidelines
+          -  Contribution/coding guidelines 
 
 # Other Application Material to be included in proposal:
 
-- CV of postdoctoral applicant
+- CV of postdoctoral applicant -->
