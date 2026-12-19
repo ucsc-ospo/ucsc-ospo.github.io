@@ -10,7 +10,7 @@ content:
   user_groups:
     - Administration
     - University of California Mentors
-    - 2026 Contributors
+    - 2027 Contributors
 design:
   columns: '2'
   show_social: false
