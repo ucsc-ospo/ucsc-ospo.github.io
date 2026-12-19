@@ -4,7 +4,7 @@ headless: true  # This file represents a page section.
 
 # Put Your Section Options Here (title, background, etc.) ...
 title: 2027 Projects
-subtitle: "Go to [2025 projects](/osre25/#projects)" 
+subtitle: "Go to [2026 projects](/osre26/#projects)" 
 
 # Position of this section on the page
 weight: 70
