@@ -12,11 +12,11 @@ design:
 
 The UCSC OSPO is looking for mentors to be part of our 2027 Open Source Research Experience Program (OSRE). Please read the [FAQ for Mentors](/osredocs/mentorfaq) and, if interested in participating, [the instructions](/osredocs/formentors) for posting projects. 
 
-{{% cta cta_link="/osredocs/mentorfaq" cta_text="27FAQ for Mentors -->" %}}
+{{% cta cta_link="/osredocs/mentorfaq" cta_text="FAQ for Mentors -->" %}}
 {{% cta cta_link="/osredocs/formentors" cta_text="The Instructions -->" %}}
 
 
-The OSRE aims to increase student capabilities in working in open source projects and creating reproducible artifacts, as well as add productive open source contributors and promote open source and reproducibility throughout the UC system and beyond.
+The OSRE aims to increase student capabilities in working in open source projects, as well as add productive open source contributors throughout the UC system and beyond.
 
 The program team at the UCSC OSPO values diversity and inclusion in all our projects. We invite mentors from groups traditionally excluded in computer science/open source communities to participate in this program.
 

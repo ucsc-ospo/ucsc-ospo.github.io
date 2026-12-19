@@ -43,7 +43,7 @@ Mentors and Org Admins expect summer contributors to act professionally and resp
 Contributors will be expected to attend all-hands and other group meetings throughout the program. These meetings will be via zoom and held at various times of day to allow participation for a wide range of time zones.  
 {{% /callout %}}
 
-Do not hesitate to contact  [Org Admins](ospo-info-group@ucsc.edu) for further questions.
+Do not hesitate to contact  [Org Admins](mailto:ospo-info-group@ucsc.edu) for further questions.
 
 ## Suggested proposal template
 
