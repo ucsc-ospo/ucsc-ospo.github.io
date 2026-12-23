@@ -1,8 +1,8 @@
 ---
 title: "Guidelines for Summer Students"
 summary:
-authors: [carlosm,slieggi]
-date: 02/06/2024
+authors: [slieggi]
+date: 12/23/2026
 
 reading_time: false  # Show estimated reading time?
 share: false  # Show social sharing links?
